@@ -149,3 +149,14 @@ Faktanya di KasJo: fee admin auto keitung dari tabel fee kamu, saldo semua reken
 
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
+
+## 2026-12-01 | daftar-wa-pin | status: draft
+Topik: Awal Desember mulai pembukuan rapi, daftar cukup nomor WhatsApp + PIN | foto: — (layar Beranda; foto orang Runway task 160bd88e-d133-4de5-b29e-81f18203540b belum bisa diunduh dari sesi)
+```
+Desember, mulai pembukuan rapi yuk! 📱
+Daftar KasJo cukup pakai nomor WhatsApp dan PIN, gak ribet. Langsung catat transaksi agen, kasir warung, sampai kasbon. Bisa di HP Android atau browser.
+
+🎁 Coba gratis 30 hari di kasjo.site (link di bio)
+
+#KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
+```
