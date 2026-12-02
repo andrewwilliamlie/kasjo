@@ -160,3 +160,14 @@ Daftar KasJo cukup pakai nomor WhatsApp dan PIN, gak ribet. Langsung catat trans
 
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
+
+## 2026-12-02 | tabel-fee-sendiri | status: draft
+Topik: Tips atur tabel fee sendiri, fee admin auto ngikut tiap catat transaksi | foto: — (layar Catat Transaksi; foto orang Canva MAHcitvMMsA belum bisa diunduh, media.canva.com diblokir di sesi)
+```
+Fee admin tiap agen beda-beda? Atur sendiri! ⚙️
+Isi tabel fee kamu sekali di KasJo, tiap catat tarik tunai, transfer, sampai bayar tagihan, fee admin langsung keisi otomatis. Laba harian auto kelihatan.
+
+🎁 Coba gratis 30 hari di kasjo.site (link di bio)
+
+#KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
+```
