@@ -171,3 +171,14 @@ Isi tabel fee kamu sekali di KasJo, tiap catat tarik tunai, transfer, sampai bay
 
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
+
+## 2026-12-03 | paket-3-bulan | status: draft
+Topik: Paket 3 bulan Rp79rb (±Rp26rb/bulan, hemat Rp8rb vs bulanan) | foto: — (layar Beranda; foto orang Canva MAHcovZ6Loo & Runway task 85f08486-d081-4a8a-a970-5dc5d9ae0aa5, belum bisa diunduh dari sesi)
+```
+Mau langganan KasJo, tapi belum mau langsung setahun? 🤔
+Ambil paket 3 bulan aja: Rp79.000, cuma sekitar Rp26rb per bulan (hemat Rp8.000 dibanding bulanan). Catat transaksi agen, kasir warung, kasbon, sampai laporan laba, semua udah termasuk.
+
+🎁 Coba gratis 30 hari di kasjo.site (link di bio)
+
+#KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
+```
