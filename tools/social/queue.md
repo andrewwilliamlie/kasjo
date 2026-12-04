@@ -182,3 +182,14 @@ Ambil paket 3 bulan aja: Rp79.000, cuma sekitar Rp26rb per bulan (hemat Rp8.000 
 
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
+
+## 2026-12-04 | perpanjang-gampang | status: draft
+Topik: Trial 30 hari habis? Perpanjang gampang di kasjo.site/perpanjang (paket 1/3/12 bulan, mulai Rp29rb) | foto: — (layar Beranda; foto orang Canva MAHcumiTnoM belum bisa diunduh dari sesi, hanya pratinjau 160 px)
+```
+Masa coba 30 hari udah abis? Santai, Bos! 😎
+Perpanjang KasJo gampang di kasjo.site/perpanjang. Pilih paket 1 bulan (Rp29.000), 3 bulan (Rp79.000) atau 1 tahun (Rp249.000), terus lanjut catat transaksi agen, kasir warung, sampai kasbon kayak biasa.
+
+🎁 Belum pernah coba? Gratis 30 hari di kasjo.site (link di bio)
+
+#KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
+```
