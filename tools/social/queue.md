@@ -193,3 +193,14 @@ Perpanjang KasJo gampang di kasjo.site/perpanjang. Pilih paket 1 bulan (Rp29.000
 
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
+
+## 2026-12-05 | buka-di-mana-aja | status: draft
+Topik: Akhir pekan, buka KasJo di browser HP atau laptop, di toko atau di rumah (nomor WA + PIN) | foto: — (layar Beranda + Laporan; foto orang Canva MAHc0g72afg belum bisa diunduh, media.canva.com diblokir di sesi)
+```
+Sabtu jaga toko, Minggu di rumah? Laba tetap kepantau 😎
+KasJo jalan di browser HP atau laptop (app.kasjo.site). Masuk pakai nomor WhatsApp + PIN, langsung kelihatan saldo, kasbon, sampai laporan laba 7 hari.
+
+🎁 Coba gratis 30 hari di kasjo.site (link di bio)
+
+#KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
+```
