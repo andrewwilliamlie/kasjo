@@ -204,3 +204,14 @@ KasJo jalan di browser HP atau laptop (app.kasjo.site). Masuk pakai nomor WhatsA
 
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
+
+## 2026-12-06 | before-after-buku | status: draft
+Topik: Minggu santai, before / after: buku tulis vs KasJo (fee, saldo, kasbon, laba rapi) | foto: — (layar Laporan; foto orang Canva MAHc6no1EUE belum bisa diunduh dari sesi, hanya pratinjau 160 px)
+```
+Masih catat pakai buku tulis? Coretan berantakan, fee dihitung manual, laci selisih 😵
+Pakai KasJo, tiap transaksi agen langsung kecatat sama fee-nya, saldo dan kasbon kepantau, laba 7 hari kelihatan sekali tap. Minggu ini ganti, auto rapi!
+
+🎁 Coba gratis 30 hari di kasjo.site (link di bio)
+
+#KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
+```
