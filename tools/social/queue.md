@@ -215,3 +215,14 @@ Pakai KasJo, tiap transaksi agen langsung kecatat sama fee-nya, saldo dan kasbon
 
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
+
+## 2026-12-07 | laba-agen-toko | status: draft
+Topik: Laba agen & laba toko dipisah (layar Laporan) | foto: — (layar Laporan; foto orang Canva MAHdAjjdnJg / desain DAHdAiM3QFs belum bisa diunduh, export-download.canva.com & media.canva.com diblokir di sesi)
+```
+Jadi agen sekaligus buka warung? Cuannya dari mana aja, nih? 🤔
+Di KasJo, laba agen (dari fee transaksi) dan laba toko (dari jualan warung) dihitung terpisah, terus digabung jadi laba bersih setelah biaya operasional. Cek hari ini, 7 hari, atau sebulan, sekali tap.
+
+🎁 Coba gratis 30 hari di kasjo.site (link di bio)
+
+#KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
+```
