@@ -226,3 +226,14 @@ Di KasJo, laba agen (dari fee transaksi) dan laba toko (dari jualan warung) dihi
 
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
+
+## 2026-12-08 | hp-baru-data-aman | status: draft
+Topik: HP rusak / ganti HP, data tetap aman (masuk lagi pakai nomor WA + PIN, backup tiap malam) | foto: — (layar Beranda; foto orang Canva MAHdGmg0JEI belum bisa diunduh, media.canva.com diblokir di sesi)
+```
+HP jatuh, layar retak... catatan pembukuannya gimana? 📱💥
+Tenang, data KasJo gak ikut rusak. Ganti HP baru, tinggal masuk lagi pakai nomor WhatsApp + PIN, transaksi, saldo, sampai kasbon masih lengkap. Plus ada backup otomatis tiap malam.
+
+🎁 Coba gratis 30 hari di kasjo.site (link di bio)
+
+#KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
+```
