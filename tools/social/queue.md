@@ -1,6 +1,6 @@
 # Antrean posting (sudah dibuat, menunggu / sudah disetujui)
 
-Status `approved` = pemilik sudah setuju (17 Nov, untuk 18–24 Nov); tugas terjadwal boleh langsung posting pada tanggalnya tanpa bertanya lagi.
+Status `approved` = pemilik sudah setuju (17 Nov untuk 18–24 Nov; 8 Des untuk 13 draf lama yang dijadwal ulang 9 Des – 2 Jan, gambar disalin ke nama tanggal baru); tugas terjadwal boleh langsung posting pada tanggalnya tanpa bertanya lagi.
 Status `draft` = belum disetujui, jangan posting.
 Gambar: `https://kasjo.site/social/<date>-<slug>-feed.jpg` dan `-story.jpg`.
 Caption Facebook = caption Instagram tanpa " (link di bio)".
@@ -83,7 +83,7 @@ Cek dulu kas laci dan saldo semua rekening di KasJo. Pasang batas minimum, nanti
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
 
-## 2026-11-25 | hari-guru-laba | status: draft
+## 2026-11-25 | hari-guru-laba | status: skipped (lewat tanggal, dibuang 8 Des)
 Topik: Hari Guru: soal berhitung, laba agen & toko dipisah | foto: — (layar Laporan; foto Canva MAHb4vpTM1k belum bisa diunduh)
 ```
 Selamat Hari Guru! 🍎 Soal hari ini: laba agen + laba toko − biaya = ?
@@ -94,7 +94,7 @@ Gak usah pusing ngitung. Di laporan KasJo, laba agen dan laba toko dipisah, biay
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM #HariGuruNasional
 ```
 
-## 2026-11-26 | paket-tahunan | status: draft
+## 2026-12-29 | paket-tahunan | status: approved
 Topik: Abis gajian, langganan setahun Rp249rb (hemat Rp99rb vs bulanan) | foto: — (layar Beranda; foto Canva MAHb-otPsiY belum bisa diunduh)
 ```
 Abis gajian, sekalian beresin langganan setahun! 💸
@@ -105,7 +105,7 @@ Paket 1 tahun KasJo cuma Rp249.000. Kalau bulanan Rp29.000 × 12 = Rp348.000, ja
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
 
-## 2026-11-27 | tutup-kasir-pecahan | status: draft
+## 2026-12-28 | tutup-kasir-pecahan | status: approved
 Topik: Abis ramai gajian, tutup kasir hitung laci per pecahan, selisih ketahuan | foto: — (kartu hitung pecahan; foto orang sudah dibuat di Canva MAHcEmYSdhk & Runway task 662d0243, belum bisa diunduh dari sesi)
 ```
 Abis ramai gajian, uang di laci pas gak nih? 🤔💵
@@ -116,7 +116,7 @@ Tutup kasir di KasJo: hitung laci per pecahan (100rb, 50rb, 20rb…), totalnya l
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
 
-## 2026-11-28 | kuis-paling-cuan | status: draft
+## 2026-12-26 | kuis-paling-cuan | status: approved
 Topik: Kuis akhir pekan abis gajian: transaksi mana paling cuan? (engagement, laporan laba) | foto: — (layar Laporan; foto orang Canva MAHcKhxrS0s belum bisa diunduh dari sesi)
 ```
 Kuis akhir pekan abis gajian! 🧠 Transaksi mana yang paling cuan buat kamu?
@@ -128,7 +128,7 @@ Jawab di komentar ya! Jawabannya beda tiap agen. Di KasJo, fee tiap transaksi te
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
 
-## 2026-11-29 | tagihan-awal-bulan | status: draft
+## 2027-01-02 | tagihan-awal-bulan | status: approved
 Topik: Awal bulan antre bayar tagihan & top up e-wallet, fee auto keitung | foto: — (layar Catat Transaksi; foto orang Canva MAHcQr0vynQ belum bisa diunduh dari sesi)
 ```
 Awal bulan, antrean bayar tagihan mulai panjang! ⚡
@@ -139,7 +139,7 @@ Listrik, BPJS, PDAM, sampai top up e-wallet, semua dicatat di KasJo. Fee admin a
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
 
-## 2026-11-30 | mitos-pembukuan-ribet | status: draft
+## 2026-12-30 | mitos-pembukuan-ribet | status: approved
 Topik: Akhir bulan tutup buku, mitos vs fakta "pembukuan itu ribet" | foto: — (layar Catat Transaksi + Beranda; foto orang Canva MAHcWhCm6HY belum bisa diunduh dari sesi)
 ```
 Akhir bulan, tutup buku? "Ribet ah!" 🙄 Eits, itu MITOS!
@@ -150,7 +150,7 @@ Faktanya di KasJo: fee admin auto keitung dari tabel fee kamu, saldo semua reken
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
 
-## 2026-12-01 | daftar-wa-pin | status: draft
+## 2026-12-09 | daftar-wa-pin | status: approved
 Topik: Awal Desember mulai pembukuan rapi, daftar cukup nomor WhatsApp + PIN | foto: — (layar Beranda; foto orang Runway task 160bd88e-d133-4de5-b29e-81f18203540b belum bisa diunduh dari sesi)
 ```
 Desember, mulai pembukuan rapi yuk! 📱
@@ -161,7 +161,7 @@ Daftar KasJo cukup pakai nomor WhatsApp dan PIN, gak ribet. Langsung catat trans
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
 
-## 2026-12-02 | tabel-fee-sendiri | status: draft
+## 2026-12-10 | tabel-fee-sendiri | status: approved
 Topik: Tips atur tabel fee sendiri, fee admin auto ngikut tiap catat transaksi | foto: — (layar Catat Transaksi; foto orang Canva MAHcitvMMsA belum bisa diunduh, media.canva.com diblokir di sesi)
 ```
 Fee admin tiap agen beda-beda? Atur sendiri! ⚙️
@@ -172,7 +172,7 @@ Isi tabel fee kamu sekali di KasJo, tiap catat tarik tunai, transfer, sampai bay
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
 
-## 2026-12-03 | paket-3-bulan | status: draft
+## 2026-12-15 | paket-3-bulan | status: approved
 Topik: Paket 3 bulan Rp79rb (±Rp26rb/bulan, hemat Rp8rb vs bulanan) | foto: — (layar Beranda; foto orang Canva MAHcovZ6Loo & Runway task 85f08486-d081-4a8a-a970-5dc5d9ae0aa5, belum bisa diunduh dari sesi)
 ```
 Mau langganan KasJo, tapi belum mau langsung setahun? 🤔
@@ -183,7 +183,7 @@ Ambil paket 3 bulan aja: Rp79.000, cuma sekitar Rp26rb per bulan (hemat Rp8.000 
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
 
-## 2026-12-04 | perpanjang-gampang | status: draft
+## 2026-12-16 | perpanjang-gampang | status: approved
 Topik: Trial 30 hari habis? Perpanjang gampang di kasjo.site/perpanjang (paket 1/3/12 bulan, mulai Rp29rb) | foto: — (layar Beranda; foto orang Canva MAHcumiTnoM belum bisa diunduh dari sesi, hanya pratinjau 160 px)
 ```
 Masa coba 30 hari udah abis? Santai, Bos! 😎
@@ -194,7 +194,7 @@ Perpanjang KasJo gampang di kasjo.site/perpanjang. Pilih paket 1 bulan (Rp29.000
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
 
-## 2026-12-05 | buka-di-mana-aja | status: draft
+## 2026-12-12 | buka-di-mana-aja | status: approved
 Topik: Akhir pekan, buka KasJo di browser HP atau laptop, di toko atau di rumah (nomor WA + PIN) | foto: — (layar Beranda + Laporan; foto orang Canva MAHc0g72afg belum bisa diunduh, media.canva.com diblokir di sesi)
 ```
 Sabtu jaga toko, Minggu di rumah? Laba tetap kepantau 😎
@@ -205,7 +205,7 @@ KasJo jalan di browser HP atau laptop (app.kasjo.site). Masuk pakai nomor WhatsA
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
 
-## 2026-12-06 | before-after-buku | status: draft
+## 2026-12-13 | before-after-buku | status: approved
 Topik: Minggu santai, before / after: buku tulis vs KasJo (fee, saldo, kasbon, laba rapi) | foto: — (layar Laporan; foto orang Canva MAHc6no1EUE belum bisa diunduh dari sesi, hanya pratinjau 160 px)
 ```
 Masih catat pakai buku tulis? Coretan berantakan, fee dihitung manual, laci selisih 😵
@@ -216,7 +216,7 @@ Pakai KasJo, tiap transaksi agen langsung kecatat sama fee-nya, saldo dan kasbon
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
 
-## 2026-12-07 | laba-agen-toko | status: draft
+## 2026-12-11 | laba-agen-toko | status: approved
 Topik: Laba agen & laba toko dipisah (layar Laporan) | foto: — (layar Laporan; foto orang Canva MAHdAjjdnJg / desain DAHdAiM3QFs belum bisa diunduh, export-download.canva.com & media.canva.com diblokir di sesi)
 ```
 Jadi agen sekaligus buka warung? Cuannya dari mana aja, nih? 🤔
@@ -227,7 +227,7 @@ Di KasJo, laba agen (dari fee transaksi) dan laba toko (dari jualan warung) dihi
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
 
-## 2026-12-08 | hp-baru-data-aman | status: draft
+## 2026-12-14 | hp-baru-data-aman | status: approved
 Topik: HP rusak / ganti HP, data tetap aman (masuk lagi pakai nomor WA + PIN, backup tiap malam) | foto: — (layar Beranda; foto orang Canva MAHdGmg0JEI belum bisa diunduh, media.canva.com diblokir di sesi)
 ```
 HP jatuh, layar retak... catatan pembukuannya gimana? 📱💥
