@@ -161,7 +161,7 @@ Daftar KasJo cukup pakai nomor WhatsApp dan PIN, gak ribet. Langsung catat trans
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
 
-## 2026-12-10 | tabel-fee-sendiri | status: approved
+## 2026-12-10 | tabel-fee-sendiri | status: posted
 Topik: Tips atur tabel fee sendiri, fee admin auto ngikut tiap catat transaksi | foto: — (layar Catat Transaksi; foto orang Canva MAHcitvMMsA belum bisa diunduh, media.canva.com diblokir di sesi)
 ```
 Fee admin tiap agen beda-beda? Atur sendiri! ⚙️
