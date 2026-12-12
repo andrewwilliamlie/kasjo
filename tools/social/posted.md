@@ -28,3 +28,4 @@ Append one row per post. Topics here are done; do not repeat them within 60 days
 | 2026-12-09 | daftar-wa-pin | Awal Desember mulai pembukuan rapi, daftar cukup nomor WhatsApp + PIN | — (layar Beranda) | yes | yes | yes |
 | 2026-12-10 | tabel-fee-sendiri | Tips atur tabel fee sendiri, fee admin auto ngikut tiap catat transaksi | — (layar Catat Transaksi) | yes | yes | yes |
 | 2026-12-11 | laba-agen-toko | Laba agen & laba toko dipisah (layar Laporan) | — (layar Laporan) | yes | yes | yes |
+| 2026-12-12 | buka-di-mana-aja | Akhir pekan, buka KasJo di browser HP atau laptop (nomor WA + PIN) | — (layar Beranda + Laporan) | yes | yes | yes |
