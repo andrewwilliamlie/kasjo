@@ -205,7 +205,7 @@ KasJo jalan di browser HP atau laptop (app.kasjo.site). Masuk pakai nomor WhatsA
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
 
-## 2026-12-13 | before-after-buku | status: approved
+## 2026-12-13 | before-after-buku | status: posted
 Topik: Minggu santai, before / after: buku tulis vs KasJo (fee, saldo, kasbon, laba rapi) | foto: — (layar Laporan; foto orang Canva MAHc6no1EUE belum bisa diunduh dari sesi, hanya pratinjau 160 px)
 ```
 Masih catat pakai buku tulis? Coretan berantakan, fee dihitung manual, laci selisih 😵
