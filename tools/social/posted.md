@@ -32,3 +32,4 @@ Append one row per post. Topics here are done; do not repeat them within 60 days
 | 2026-12-13 | before-after-buku | Minggu santai, before / after: buku tulis vs KasJo (fee, saldo, kasbon, laba rapi) | — (layar Laporan) | yes | yes | yes |
 | 2026-12-14 | hp-baru-data-aman | HP rusak / ganti HP, data tetap aman (masuk lagi pakai nomor WA + PIN, backup tiap malam) | — (layar Beranda) | yes | yes | yes |
 | 2026-12-15 | paket-3-bulan | Paket 3 bulan Rp79rb (±Rp26rb/bulan, hemat Rp8rb vs bulanan) | — (layar Beranda) | yes | yes | yes |
+| 2026-12-16 | perpanjang-gampang | Trial 30 hari habis? Perpanjang gampang di kasjo.site/perpanjang (paket 1/3/12 bulan, mulai Rp29rb) | — (layar Beranda) | yes | yes | yes |
