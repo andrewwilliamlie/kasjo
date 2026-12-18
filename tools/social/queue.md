@@ -250,7 +250,7 @@ Di KasJo, catat kasbon lengkap sama jatuh temponya, terus kirim pengingat sopan 
 ```
 
 ## 2026-12-18 | libur-sekolah-ramai | status: draft
-Topik: Libur sekolah warung rame: scan barcode, stok auto berkurang | foto: ibu-warung-hp-kasir (dipakai ulang, izin pemilik 8 Des)
+Topik: Libur sekolah warung rame: scan barcode, stok auto berkurang | foto: ibu-warung-hp-kasir (dipakai ulang, izin pemilik 8 Des) | alt foto baru Canva MAHeCpKnGk0 (18 Des, belum bisa diunduh)
 ```
 Libur sekolah, warung rame bocil jajan! 🍭
 Kasir KasJo auto ngebut: scan barcode pakai kamera HP, stok berkurang sendiri, total langsung keluar. Gak pake antre panjang.
