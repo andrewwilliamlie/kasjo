@@ -261,7 +261,7 @@ Kasir KasJo auto ngebut: scan barcode pakai kamera HP, stok berkurang sendiri, t
 ```
 
 ## 2026-12-19 | sabtu-santai | status: draft
-Topik: Sabtu santai, laba & saldo auto keitung | foto: pemilik-hammock-santai (dipakai ulang, izin pemilik 8 Des)
+Topik: Sabtu santai, laba & saldo auto keitung | foto: pemilik-hammock-santai (dipakai ulang, izin pemilik 8 Des) | alt foto baru Canva MAHeIvSCh2g (19 Des, belum bisa diunduh) | gambar dirender 19 Des
 ```
 Sabtu gini enaknya rebahan dulu, Bos! 😎
 Laba harian, saldo kas & bank, sampai kasbon auto keitung dari tiap transaksi di KasJo. Laporan udah beres, tinggal cek dari HP.
