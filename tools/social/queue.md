@@ -272,7 +272,7 @@ Laba harian, saldo kas & bank, sampai kasbon auto keitung dari tiap transaksi di
 ```
 
 ## 2026-12-20 | minggu-tidur-tenang | status: draft
-Topik: Backup otomatis tiap malam, ganti HP data aman | foto: pria-tidur-nyenyak (dipakai ulang, izin pemilik 8 Des)
+Topik: Backup otomatis tiap malam, ganti HP data aman | foto: pria-tidur-nyenyak (dipakai ulang, izin pemilik 8 Des) | alt foto baru Canva MAHeOitgFsA (20 Des, belum bisa diunduh)
 ```
 Minggu = jatah tidur siang 😴
 Data KasJo dibackup otomatis tiap malam. HP rusak atau ganti HP? Tinggal masuk lagi pakai nomor WhatsApp + PIN, catatan tetap lengkap.
