@@ -283,7 +283,7 @@ Data KasJo dibackup otomatis tiap malam. HP rusak atau ganti HP? Tinggal masuk l
 ```
 
 ## 2026-12-21 | saldo-jelang-nataru | status: draft
-Topik: Jelang Nataru: alarm saldo menipis | foto: agen-panik-hp (dipakai ulang, izin pemilik 8 Des)
+Topik: Jelang Nataru: alarm saldo menipis | foto: agen-panik-hp (dipakai ulang, izin pemilik 8 Des) | alt foto baru Canva MAHeUkF2Z08 (21 Des, belum bisa diunduh)
 ```
 Jelang Nataru, transfer & tarik tunai makin rame. Saldo bank habis pas lagi antre? 😱
 Pasang batas minimum tiap rekening & deposit supplier di KasJo, nanti muncul alarm "saldo menipis" sebelum kehabisan.
