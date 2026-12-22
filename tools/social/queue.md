@@ -294,7 +294,7 @@ Pasang batas minimum tiap rekening & deposit supplier di KasJo, nanti muncul ala
 ```
 
 ## 2026-12-22 | hari-ibu | status: draft
-Topik: Selamat Hari Ibu untuk ibu agen & pemilik warung | foto: ibu-hijau-cek-stok (dipakai ulang, izin pemilik 8 Des)
+Topik: Selamat Hari Ibu untuk ibu agen & pemilik warung | foto: ibu-hijau-cek-stok (dipakai ulang, izin pemilik 8 Des) | alt foto baru Canva MAHeakCOdIk (ibu berhijab + anak bawa bunga di warung; versi 4x MAHeargFM3U; 22 Des, belum bisa diunduh) | gambar dicek 22 Des: rapi
 ```
 Selamat Hari Ibu! 💐
 Buat para ibu agen dan pemilik warung yang jaga usaha sambil jaga keluarga: kalian hebat! Semoga usahanya makin lancar dan cuannya makin rapi.
