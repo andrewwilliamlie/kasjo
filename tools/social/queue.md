@@ -305,7 +305,7 @@ Buat para ibu agen dan pemilik warung yang jaga usaha sambil jaga keluarga: kali
 ```
 
 ## 2026-12-23 | qris-belanja-nataru | status: draft
-Topik: QRIS toko tampil layar penuh + total | foto: ibu-pink-qris (dipakai ulang, izin pemilik 8 Des)
+Topik: QRIS toko tampil layar penuh + total | foto: ibu-pink-qris (dipakai ulang, izin pemilik 8 Des) | alt foto baru Canva MAHegjxeNNY (bapak polo hijau pegang HP di warung berhias lampu Nataru; 23 Des, belum bisa diunduh) | gambar dicek 23 Des: rapi
 ```
 Pembeli: "Bisa bayar QRIS, Kak?" Bisa dong! 📲
 Di kasir KasJo, pilih bayar QRIS, QRIS toko kamu tampil layar penuh bareng total belanjanya. Pembeli tinggal scan, belanja Nataru makin lancar.
