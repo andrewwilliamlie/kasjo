@@ -316,7 +316,7 @@ Di kasir KasJo, pilih bayar QRIS, QRIS toko kamu tampil layar penuh bareng total
 ```
 
 ## 2026-12-24 | struk-cepat-ramai | status: draft
-Topik: Struk langsung cetak printer Bluetooth | foto: wanita-struk-panjang (dipakai ulang, izin pemilik 8 Des)
+Topik: Struk langsung cetak printer Bluetooth | foto: wanita-struk-panjang (dipakai ulang, izin pemilik 8 Des) | alt foto baru Canva MAHemg0FTMY (ibu kaos merah sobek struk dari printer Bluetooth di warung berhias lampu Natal; 24 Des, belum bisa diunduh) | gambar dicek 24 Des: rapi
 ```
 Malam Natal, pembeli rame? Struk langsung cetak! 🧾
 Sambungkan printer Bluetooth 58 atau 80 mm ke KasJo, struk penjualan & transaksi agen keluar rapi dan cepat.
