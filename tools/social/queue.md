@@ -327,7 +327,7 @@ Sambungkan printer Bluetooth 58 atau 80 mm ke KasJo, struk penjualan & transaksi
 ```
 
 ## 2026-12-25 | selamat-natal | status: draft
-Topik: Selamat Natal, warung kepantau dari HP | foto: bapak-ngopi-pantau-hp (dipakai ulang, izin pemilik 8 Des)
+Topik: Selamat Natal, warung kepantau dari HP | foto: bapak-ngopi-pantau-hp (dipakai ulang, izin pemilik 8 Des) | alt foto baru Canva MAHeshCsbts (ibu blus merah cek HP di warung dengan pohon Natal kecil & lampu; 25 Des, belum bisa diunduh) | gambar dicek 25 Des: rapi
 ```
 Selamat Hari Natal! 🎄
 Selamat merayakan bersama keluarga. Kalau warung tetap buka, laba, saldo, dan transaksi kasir tetap bisa kamu pantau dari HP lewat KasJo.
