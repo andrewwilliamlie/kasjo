@@ -116,7 +116,7 @@ Tutup kasir di KasJo: hitung laci per pecahan (100rb, 50rb, 20rb…), totalnya l
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
 
-## 2026-12-26 | kuis-paling-cuan | status: approved
+## 2026-12-26 | kuis-paling-cuan | status: posted
 Topik: Kuis akhir pekan abis gajian: transaksi mana paling cuan? (engagement, laporan laba) | foto: — (layar Laporan; foto orang Canva MAHcKhxrS0s belum bisa diunduh dari sesi)
 ```
 Kuis akhir pekan abis gajian! 🧠 Transaksi mana yang paling cuan buat kamu?
