@@ -338,7 +338,7 @@ Selamat merayakan bersama keluarga. Kalau warung tetap buka, laba, saldo, dan tr
 ```
 
 ## 2026-12-27 | libur-panjang-piknik | status: draft
-Topik: Libur panjang, toko aman dipantau dari HP | foto: pasangan-piknik (dipakai ulang, izin pemilik 8 Des)
+Topik: Libur panjang, toko aman dipantau dari HP | foto: pasangan-piknik (dipakai ulang, izin pemilik 8 Des) | alt foto baru Canva MAHe4neicf8 (ibu kemeja kuning + topi jerami cek HP di pantai; 27 Des, belum bisa diunduh, media.canva.com diblokir) | gambar dicek 27 Des: rapi
 ```
 Libur panjang akhir tahun? Piknik dulu ah! 🧺
 Kasir catat transaksi di toko, kamu cek laba, saldo, dan kasbon dari HP di mana aja. Kasir bisa catat & jual, tapi gak bisa hapus data.
