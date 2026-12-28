@@ -260,7 +260,7 @@ Kasir KasJo auto ngebut: scan barcode pakai kamera HP, stok berkurang sendiri, t
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
 
-## 2027-01-03 | sabtu-santai | status: approved
+## 2027-01-09 | sabtu-santai | status: approved
 Topik: Sabtu santai, laba & saldo auto keitung | foto: pemilik-hammock-santai (dipakai ulang, izin pemilik 8 Des) | alt foto baru Canva MAHeIvSCh2g (19 Des, belum bisa diunduh) | gambar dirender 19 Des
 ```
 Sabtu gini enaknya rebahan dulu, Bos! 😎
@@ -271,7 +271,7 @@ Laba harian, saldo kas & bank, sampai kasbon auto keitung dari tiap transaksi di
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
 
-## 2027-01-04 | minggu-tidur-tenang | status: approved
+## 2027-01-03 | minggu-tidur-tenang | status: approved
 Topik: Backup otomatis tiap malam, ganti HP data aman | foto: pria-tidur-nyenyak (dipakai ulang, izin pemilik 8 Des) | alt foto baru Canva MAHeOitgFsA (20 Des, belum bisa diunduh)
 ```
 Minggu = jatah tidur siang 😴
