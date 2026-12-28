@@ -369,3 +369,135 @@ Resolusi tahun ini: cuan makin rapi! Mulai catat transaksi agen, kasir warung, d
 
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
+
+## 2027-01-04 | warung-buka-lagi | status: draft
+Topik: Libur usai, warung buka lagi: stok auto berkurang | foto: ibu-warung-hp-kasir (dipakai ulang, batch Januari)
+```
+Libur usai, warung buka lagi! 🛒
+Sebelum rame, cek stok dulu di KasJo. Tiap barang terjual di kasir, stoknya auto berkurang, jadi kelihatan mana yang harus kulakan.
+
+🎁 Coba gratis 30 hari di kasjo.site (link di bio)
+
+#KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
+```
+
+## 2027-01-06 | kasbon-awal-tahun | status: draft
+Topik: Awal tahun, tagih kasbon lama via WA | foto: pelanggan-kasbon-canggung (dipakai ulang, batch Januari)
+```
+Awal tahun, kasbon lama belum lunas? "Nanti ya, Bang!" 🙃
+Catat kasbon lengkap sama jatuh temponya di KasJo, terus kirim pengingat sopan lewat WhatsApp sekali tap. Tagih tanpa drama!
+
+🎁 Coba gratis 30 hari di kasjo.site (link di bio)
+
+#KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
+```
+
+## 2027-01-07 | target-cuan-2027 | status: draft
+Topik: Target cuan 2027: pantau laba harian | foto: bapak-batik-gajian (dipakai ulang, batch Januari)
+```
+Target cuan 2027 udah dipasang? 🎯
+Pantau tiap hari di KasJo: laba hari ini, 7 hari, dan bulanan tinggal tap. Jadi tahu kapan harus gas, kapan harus hemat.
+
+🎁 Coba gratis 30 hari di kasjo.site (link di bio)
+
+#KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
+```
+
+## 2027-01-08 | jumat-fee-auto | status: draft
+Topik: Jumat rame transfer: fee admin auto keitung | foto: agen-hijab-tunjuk-hp (dipakai ulang, batch Januari)
+```
+Jumat rame transfer & tarik tunai, fee-nya gimana? 💸
+Atur tabel fee sekali di KasJo, tiap catat transaksi fee admin langsung keisi otomatis. Laba harian auto kelihatan.
+
+🎁 Coba gratis 30 hari di kasjo.site (link di bio)
+
+#KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
+```
+
+## 2027-01-10 | minggu-pantau-rumah | status: draft
+Topik: Minggu di rumah, warung kepantau dari HP | foto: bapak-ngopi-pantau-hp (dipakai ulang, batch Januari)
+```
+Minggu ngopi di rumah, warung tetap kepantau ☕
+Kasir catat transaksi di toko, kamu cek laba, saldo, dan transaksinya dari HP lewat KasJo.
+
+🎁 Coba gratis 30 hari di kasjo.site (link di bio)
+
+#KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
+```
+
+## 2027-01-11 | senin-laci-pas | status: draft
+Topik: Tutup kasir hitung laci per pecahan | foto: kaget-laci-kasir (dipakai ulang, batch Januari)
+```
+Tutup kasir, hitung laci... kok selisih?! 😩
+Di KasJo, hitung laci per pecahan (100rb, 50rb, 20rb…), totalnya langsung dicocokkan sama catatan. Lebih atau kurang, auto ketahuan.
+
+🎁 Coba gratis 30 hari di kasjo.site (link di bio)
+
+#KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
+```
+
+## 2027-01-12 | alarm-saldo | status: draft
+Topik: Alarm saldo menipis sebelum kehabisan | foto: agen-panik-hp (dipakai ulang, batch Januari)
+```
+Pelanggan antre, saldo bank kosong? Waduh! 😱
+Pasang batas minimum tiap rekening & deposit supplier di KasJo, nanti muncul alarm "saldo menipis" sebelum kehabisan.
+
+🎁 Coba gratis 30 hari di kasjo.site (link di bio)
+
+#KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
+```
+
+## 2027-01-13 | struk-bluetooth | status: draft
+Topik: Struk cetak lewat printer Bluetooth | foto: wanita-struk-panjang (dipakai ulang, batch Januari)
+```
+Pelanggan minta bukti transaksi? Struk langsung cetak! 🧾
+Sambungkan printer Bluetooth 58 atau 80 mm ke KasJo, struk transaksi agen & penjualan keluar rapi.
+
+🎁 Coba gratis 30 hari di kasjo.site (link di bio)
+
+#KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
+```
+
+## 2027-01-14 | kulakan-cek-stok | status: draft
+Topik: Mau kulakan, cek stok di HP | foto: ibu-hijau-cek-stok (dipakai ulang, batch Januari)
+```
+Mau kulakan, tapi lupa barang apa yang abis? 📦
+Cek di HP aja! Stok tiap barang kelihatan di KasJo dan auto berkurang tiap terjual. Kulakan jadi pas, gak kelebihan, gak kehabisan.
+
+🎁 Coba gratis 30 hari di kasjo.site (link di bio)
+
+#KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
+```
+
+## 2027-01-15 | kasir-gak-bisa-hapus | status: draft
+Topik: Kasir gak bisa hapus transaksi, semua tercatat | foto: kasir-rompi-jujur (dipakai ulang, batch Januari)
+```
+Punya kasir? Tenang aja 🙋‍♀️
+Di KasJo, kasir cuma bisa catat & jual, gak bisa hapus atau ubah transaksi. Semua tercatat di riwayat aktivitas: siapa, apa, kapan.
+
+🎁 Coba gratis 30 hari di kasjo.site (link di bio)
+
+#KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
+```
+
+## 2027-01-16 | sabtu-scan-barcode | status: draft
+Topik: Scan barcode pakai kamera HP | foto: pemuda-scan-barcode (dipakai ulang, batch Januari)
+```
+Sabtu warung rame pembeli? Scan pakai HP! 🤳
+Arahkan kamera HP ke barcode, barang langsung masuk keranjang kasir KasJo. Punya scanner? Bisa dipakai juga.
+
+🎁 Coba gratis 30 hari di kasjo.site (link di bio)
+
+#KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
+```
+
+## 2027-01-17 | minggu-piknik | status: draft
+Topik: Libur akhir pekan, toko tetap aman | foto: pasangan-piknik (dipakai ulang, batch Januari)
+```
+Minggu libur dulu ya, piknik! 🧺
+Kasir catat transaksi di toko, kamu cek laba, saldo, dan kasbon dari HP di mana aja. Toko tetap aman.
+
+🎁 Coba gratis 30 hari di kasjo.site (link di bio)
+
+#KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
+```
