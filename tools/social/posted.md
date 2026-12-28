@@ -34,3 +34,4 @@ Append one row per post. Topics here are done; do not repeat them within 60 days
 | 2026-12-15 | paket-3-bulan | Paket 3 bulan Rp79rb (±Rp26rb/bulan, hemat Rp8rb vs bulanan) | — (layar Beranda) | yes | yes | yes |
 | 2026-12-16 | perpanjang-gampang | Trial 30 hari habis? Perpanjang gampang di kasjo.site/perpanjang (paket 1/3/12 bulan, mulai Rp29rb) | — (layar Beranda) | yes | yes | yes |
 | 2026-12-26 | kuis-paling-cuan | Kuis akhir pekan abis gajian: transaksi mana paling cuan? (engagement, laporan laba) | — (layar Laporan) | yes | yes | yes |
+| 2026-12-28 | tutup-kasir-pecahan | Abis ramai gajian, tutup kasir hitung laci per pecahan, selisih ketahuan | — (kartu hitung pecahan) | yes | yes | yes |

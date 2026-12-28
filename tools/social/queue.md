@@ -105,7 +105,7 @@ Paket 1 tahun KasJo cuma Rp249.000. Kalau bulanan Rp29.000 × 12 = Rp348.000, ja
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
 
-## 2026-12-28 | tutup-kasir-pecahan | status: approved
+## 2026-12-28 | tutup-kasir-pecahan | status: posted
 Topik: Abis ramai gajian, tutup kasir hitung laci per pecahan, selisih ketahuan | foto: — (kartu hitung pecahan; foto orang sudah dibuat di Canva MAHcEmYSdhk & Runway task 662d0243, belum bisa diunduh dari sesi)
 ```
 Abis ramai gajian, uang di laci pas gak nih? 🤔💵
