@@ -238,7 +238,7 @@ Tenang, data KasJo gak ikut rusak. Ganti HP baru, tinggal masuk lagi pakai nomor
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
 
-## 2026-12-17 | kasbon-akhir-tahun | status: draft
+## 2026-12-17 | kasbon-akhir-tahun | status: skipped (persetujuan pemilik baru masuk 28 Des, tanggal sudah lewat)
 Topik: Kasbon pelanggan sering lupa ditagih, kasbon pelanggan | foto: pelanggan-kasbon-canggung (dipakai ulang, izin pemilik 8 Des)
 ```
 Jelang akhir tahun, kasbon numpuk? "Besok ya, Bang!" 🙃
@@ -249,7 +249,7 @@ Di KasJo, catat kasbon lengkap sama jatuh temponya, terus kirim pengingat sopan 
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
 
-## 2026-12-18 | libur-sekolah-ramai | status: draft
+## 2026-12-18 | libur-sekolah-ramai | status: skipped (persetujuan pemilik baru masuk 28 Des, tanggal sudah lewat)
 Topik: Libur sekolah warung rame: scan barcode, stok auto berkurang | foto: ibu-warung-hp-kasir (dipakai ulang, izin pemilik 8 Des) | alt foto baru Canva MAHeCpKnGk0 (18 Des, belum bisa diunduh)
 ```
 Libur sekolah, warung rame bocil jajan! 🍭
@@ -260,7 +260,7 @@ Kasir KasJo auto ngebut: scan barcode pakai kamera HP, stok berkurang sendiri, t
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
 
-## 2026-12-19 | sabtu-santai | status: draft
+## 2027-01-03 | sabtu-santai | status: approved
 Topik: Sabtu santai, laba & saldo auto keitung | foto: pemilik-hammock-santai (dipakai ulang, izin pemilik 8 Des) | alt foto baru Canva MAHeIvSCh2g (19 Des, belum bisa diunduh) | gambar dirender 19 Des
 ```
 Sabtu gini enaknya rebahan dulu, Bos! 😎
@@ -271,7 +271,7 @@ Laba harian, saldo kas & bank, sampai kasbon auto keitung dari tiap transaksi di
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
 
-## 2026-12-20 | minggu-tidur-tenang | status: draft
+## 2027-01-04 | minggu-tidur-tenang | status: approved
 Topik: Backup otomatis tiap malam, ganti HP data aman | foto: pria-tidur-nyenyak (dipakai ulang, izin pemilik 8 Des) | alt foto baru Canva MAHeOitgFsA (20 Des, belum bisa diunduh)
 ```
 Minggu = jatah tidur siang 😴
@@ -282,7 +282,7 @@ Data KasJo dibackup otomatis tiap malam. HP rusak atau ganti HP? Tinggal masuk l
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
 
-## 2026-12-21 | saldo-jelang-nataru | status: draft
+## 2026-12-21 | saldo-jelang-nataru | status: skipped (persetujuan pemilik baru masuk 28 Des, tanggal sudah lewat)
 Topik: Jelang Nataru: alarm saldo menipis | foto: agen-panik-hp (dipakai ulang, izin pemilik 8 Des) | alt foto baru Canva MAHeUkF2Z08 (21 Des, belum bisa diunduh)
 ```
 Jelang Nataru, transfer & tarik tunai makin rame. Saldo bank habis pas lagi antre? 😱
@@ -293,7 +293,7 @@ Pasang batas minimum tiap rekening & deposit supplier di KasJo, nanti muncul ala
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
 
-## 2026-12-22 | hari-ibu | status: draft
+## 2026-12-22 | hari-ibu | status: skipped (persetujuan pemilik baru masuk 28 Des, tanggal sudah lewat)
 Topik: Selamat Hari Ibu untuk ibu agen & pemilik warung | foto: ibu-hijau-cek-stok (dipakai ulang, izin pemilik 8 Des) | alt foto baru Canva MAHeakCOdIk (ibu berhijab + anak bawa bunga di warung; versi 4x MAHeargFM3U; 22 Des, belum bisa diunduh) | gambar dicek 22 Des: rapi
 ```
 Selamat Hari Ibu! 💐
@@ -304,18 +304,18 @@ Buat para ibu agen dan pemilik warung yang jaga usaha sambil jaga keluarga: kali
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
 
-## 2026-12-23 | qris-belanja-nataru | status: draft
+## 2027-01-05 | qris-belanja-nataru | status: approved
 Topik: QRIS toko tampil layar penuh + total | foto: ibu-pink-qris (dipakai ulang, izin pemilik 8 Des) | alt foto baru Canva MAHegjxeNNY (bapak polo hijau pegang HP di warung berhias lampu Nataru; 23 Des, belum bisa diunduh) | gambar dicek 23 Des: rapi
 ```
 Pembeli: "Bisa bayar QRIS, Kak?" Bisa dong! 📲
-Di kasir KasJo, pilih bayar QRIS, QRIS toko kamu tampil layar penuh bareng total belanjanya. Pembeli tinggal scan, belanja Nataru makin lancar.
+Di kasir KasJo, pilih bayar QRIS, QRIS toko kamu tampil layar penuh bareng total belanjanya. Pembeli tinggal scan, kasir makin lancar.
 
 🎁 Coba gratis 30 hari di kasjo.site (link di bio)
 
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
 
-## 2026-12-24 | struk-cepat-ramai | status: draft
+## 2026-12-24 | struk-cepat-ramai | status: skipped (persetujuan pemilik baru masuk 28 Des, tanggal sudah lewat)
 Topik: Struk langsung cetak printer Bluetooth | foto: wanita-struk-panjang (dipakai ulang, izin pemilik 8 Des) | alt foto baru Canva MAHemg0FTMY (ibu kaos merah sobek struk dari printer Bluetooth di warung berhias lampu Natal; 24 Des, belum bisa diunduh) | gambar dicek 24 Des: rapi
 ```
 Malam Natal, pembeli rame? Struk langsung cetak! 🧾
@@ -326,7 +326,7 @@ Sambungkan printer Bluetooth 58 atau 80 mm ke KasJo, struk penjualan & transaksi
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
 
-## 2026-12-25 | selamat-natal | status: draft
+## 2026-12-25 | selamat-natal | status: skipped (persetujuan pemilik baru masuk 28 Des, tanggal sudah lewat)
 Topik: Selamat Natal, warung kepantau dari HP | foto: bapak-ngopi-pantau-hp (dipakai ulang, izin pemilik 8 Des) | alt foto baru Canva MAHeshCsbts (ibu blus merah cek HP di warung dengan pohon Natal kecil & lampu; 25 Des, belum bisa diunduh) | gambar dicek 25 Des: rapi
 ```
 Selamat Hari Natal! 🎄
@@ -337,7 +337,7 @@ Selamat merayakan bersama keluarga. Kalau warung tetap buka, laba, saldo, dan tr
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
 
-## 2026-12-27 | libur-panjang-piknik | status: draft
+## 2026-12-27 | libur-panjang-piknik | status: skipped (persetujuan pemilik baru masuk 28 Des, tanggal sudah lewat)
 Topik: Libur panjang, toko aman dipantau dari HP | foto: pasangan-piknik (dipakai ulang, izin pemilik 8 Des) | alt foto baru Canva MAHe4neicf8 (ibu kemeja kuning + topi jerami cek HP di pantai; 27 Des, belum bisa diunduh, media.canva.com diblokir) | gambar dicek 27 Des: rapi
 ```
 Libur panjang akhir tahun? Piknik dulu ah! 🧺
@@ -348,7 +348,7 @@ Kasir catat transaksi di toko, kamu cek laba, saldo, dan kasbon dari HP di mana 
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
 
-## 2026-12-31 | rekap-desember | status: draft
+## 2026-12-31 | rekap-desember | status: approved
 Topik: Rekap Desember: laporan bulan ini & bulan lalu | foto: wanita-kacamata-laporan (dipakai ulang, izin pemilik 8 Des)
 ```
 Hari terakhir 2026, rekap Desember udah? 📊
@@ -359,7 +359,7 @@ Di KasJo, laporan bulan ini dan bulan lalu tinggal tap: laba bersih, total fee, 
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
 
-## 2027-01-01 | tahun-baru-2027 | status: draft
+## 2027-01-01 | tahun-baru-2027 | status: approved
 Topik: Tahun Baru 2027: resolusi cuan rapi, gratis 30 hari | foto: agen-teriak-senang-koin (dipakai ulang, izin pemilik 8 Des)
 ```
 Selamat Tahun Baru 2027! 🎉
