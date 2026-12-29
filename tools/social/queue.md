@@ -94,7 +94,7 @@ Gak usah pusing ngitung. Di laporan KasJo, laba agen dan laba toko dipisah, biay
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM #HariGuruNasional
 ```
 
-## 2026-12-29 | paket-tahunan | status: approved
+## 2026-12-29 | paket-tahunan | status: posted
 Topik: Abis gajian, langganan setahun Rp249rb (hemat Rp99rb vs bulanan) | foto: — (layar Beranda; foto Canva MAHb-otPsiY belum bisa diunduh)
 ```
 Abis gajian, sekalian beresin langganan setahun! 💸
