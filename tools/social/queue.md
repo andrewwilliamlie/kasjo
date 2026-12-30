@@ -139,7 +139,7 @@ Listrik, BPJS, PDAM, sampai top up e-wallet, semua dicatat di KasJo. Fee admin a
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
 
-## 2026-12-30 | mitos-pembukuan-ribet | status: approved
+## 2026-12-30 | mitos-pembukuan-ribet | status: posted
 Topik: Akhir bulan tutup buku, mitos vs fakta "pembukuan itu ribet" | foto: — (layar Catat Transaksi + Beranda; foto orang Canva MAHcWhCm6HY belum bisa diunduh dari sesi)
 ```
 Akhir bulan, tutup buku? "Ribet ah!" 🙄 Eits, itu MITOS!
