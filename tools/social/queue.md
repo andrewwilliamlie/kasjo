@@ -348,7 +348,7 @@ Kasir catat transaksi di toko, kamu cek laba, saldo, dan kasbon dari HP di mana 
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
 
-## 2026-12-31 | rekap-desember | status: approved
+## 2026-12-31 | rekap-desember | status: posted
 Topik: Rekap Desember: laporan bulan ini & bulan lalu | foto: wanita-kacamata-laporan (dipakai ulang, izin pemilik 8 Des)
 ```
 Hari terakhir 2026, rekap Desember udah? 📊

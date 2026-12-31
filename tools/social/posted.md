@@ -37,3 +37,4 @@ Append one row per post. Topics here are done; do not repeat them within 60 days
 | 2026-12-28 | tutup-kasir-pecahan | Abis ramai gajian, tutup kasir hitung laci per pecahan, selisih ketahuan | — (kartu hitung pecahan) | yes | yes | yes |
 | 2026-12-29 | paket-tahunan | Abis gajian, langganan setahun Rp249rb (hemat Rp99rb vs bulanan) | — (layar Beranda) | yes | yes | yes |
 | 2026-12-30 | mitos-pembukuan-ribet | Akhir bulan tutup buku, mitos vs fakta "pembukuan itu ribet" | — (layar Catat Transaksi + Beranda) | yes | yes | yes |
+| 2026-12-31 | rekap-desember | Rekap Desember: laporan bulan ini & bulan lalu | wanita-kacamata-laporan | yes | yes | yes |
