@@ -359,7 +359,7 @@ Di KasJo, laporan bulan ini dan bulan lalu tinggal tap: laba bersih, total fee, 
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
 
-## 2027-01-01 | tahun-baru-2027 | status: approved
+## 2027-01-01 | tahun-baru-2027 | status: posted
 Topik: Tahun Baru 2027: resolusi cuan rapi, gratis 30 hari | foto: agen-teriak-senang-koin (dipakai ulang, izin pemilik 8 Des)
 ```
 Selamat Tahun Baru 2027! 🎉
