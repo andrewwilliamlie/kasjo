@@ -128,7 +128,7 @@ Jawab di komentar ya! Jawabannya beda tiap agen. Di KasJo, fee tiap transaksi te
 #KasJo #HausJo #AgenBRILink #MiniATM #AgenLaku #CuanAgen #UMKM
 ```
 
-## 2027-01-02 | tagihan-awal-bulan | status: approved
+## 2027-01-02 | tagihan-awal-bulan | status: posted
 Topik: Awal bulan antre bayar tagihan & top up e-wallet, fee auto keitung | foto: — (layar Catat Transaksi; foto orang Canva MAHcQr0vynQ belum bisa diunduh dari sesi)
 ```
 Awal bulan, antrean bayar tagihan mulai panjang! ⚡
